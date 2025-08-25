@@ -1,0 +1,78 @@
+/* Observação: Estiliza o corpo da página para centralizar o conteúdo e definir um fundo */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f4f8;
+}
+
+/* Observação: Estiliza o título com uma cor vibrante e margem */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Observação: Estiliza os parágrafos de instruções e mensagens */
+p {
+    font-size: 18px;
+    color: #34495e;
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* Observação: Estiliza o campo de entrada para ser claro e fácil de usar */
+input[type="number"] {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin: 10px 0;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Observação: Adiciona efeito ao passar o mouse ou clicar no input */
+input[type="number"]:focus {
+    border-color: #2980b9;
+    box-shadow: 0 0 5px rgba(41, 128, 185, 0.5);
+}
+
+/* Observação: Estiliza o botão com uma cor chamativa e efeito de hover */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Observação: Muda a cor do botão ao passar o mouse */
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Observação: Desativa visualmente o botão quando está disabled */
+button:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+
+/* Observação: Estiliza as mensagens do jogo (dicas, resultados) */
+#message {
+    font-weight: bold;
+    color: #e74c3c;
+    min-height: 24px; /* Evita pulos na página quando a mensagem muda */
+}
+
+/* Observação: Estiliza o contador de tentativas */
+#attempts {
+    color: #2c3e50;
+    font-weight: bold;
+}
